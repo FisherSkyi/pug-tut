@@ -1,0 +1,16 @@
+doctype html
+html
+    head
+        link(rel="stylesheet" href="style.css")
+    body
+        h1 For-Schleife
+        - const date = ["Oct 8", "Oct 18", "Oct 21", "Dec 2", "Dec 24", "Dec 26", "Dec 30", "Jan 10"]
+        - const event = ["Init Commit", "Performance", "Urgent Repair", "Beta Release", "Disney", "HJ", "CK", "Final Release"]
+        each val, index in date
+            p #{val} — #{event[index]}
+        else
+            p No values found!
+        
+
+        
+        
